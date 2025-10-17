@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>Fale Conosco - Siqueira Corretora de Seguros</title>
+        <meta name="viewport" content="width=device-width">
+        <link rel="stylesheet" type="text/css" href="reset.css">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="box">
+                <h1>
+                    <img width="300px" src="Imagens/Logo.jpg" alt="Logo">
+                </h1>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li><a href="servicos.html">Serviços</a>
+                        </li>
+                        <li>
+                            <a href="fale.html">Fale Conosco</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main-fale">
+            <form>
+                <label for="name">Nome: </label>
+                <input type="text" id="name" class="input-text" required>
+
+                <label for="email">E-mail: </label>
+                <input type="text" id="email" class="input-text" required>
+
+                <label for="celular">Celular: </label>
+                <input type="text" id="celular" class="input-text" required>
+
+                <label for="message">Mensagem: </label>
+                <textarea cols="70" rows="10" id="message" class="input-text"></textarea>
+
+                <fieldset>
+                    <legend>Como podemos entrar em contato?</legend>
+                    
+                    <label for="whatsapp-radio">
+                    <input type="radio" name="contact" id="whatsapp-radio" value="Whatsapp" checked>Whatsapp
+                    </label>
+
+                    <label for="celular-radio">
+                    <input type="radio" name="contact" id="celular-radio" value="Celular">Celular
+                    </label>
+
+                    <label for="email-radio">
+                    <input type="radio" name="contact" id="email-radio" value="E-mail">E-mail
+                    </label>
+                </fieldset>
+
+                <label class="checkbox">
+                    <input type="checkbox" id="news" checked>Quero receber notícias promocionais
+                </label>
+                
+                <input type="submit" value="Enviar" class="enviar">
+                
+                <table>
+                    <tr>
+                        <th>Segunda à Sexta</th>
+                        <th>Sábado</th>
+                        <th>Domingo</th>
+                    </tr>
+                    <tr>
+                        <td>6h às 18h</td>
+                        <td>9h às 12h</td>
+                        <td>13h às 18h</td>
+                    </tr>
+                    
+                </table>
+            </form>
+
+            
+            
+        </main>
+
+        <footer>
+            <img width="200px" src="Imagens/Logo.jpg" alt="Logo">
+            <p>
+                &copy; Copyright 2021
+            </p>
+
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,47 @@
+.titulo-principal {
+    text-align: center;
+    background-color: cyan;
+    padding: 35px;
+}
+
+#imagem1 {
+    width: 100%;
+}
+
+.principal {
+    background-color: cyan;
+    padding: 35px;
+}
+
+.titulo-centralizado {
+    text-align: center;
+}
+
+p {
+   text-align: center; 
+}
+
+strong em {
+color: green;
+}
+
+#feedback {
+    font-size: 22px;
+    color: red;
+}
+
+.diferencial {
+    background-color: yellow;
+}
+
+.lista-diferencial {
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    margin-right: 15%;
+}
+
+.itens {
+    font-size: 20px;
+    font-style: italic;
+}

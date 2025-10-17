@@ -1,0 +1,250 @@
+body {
+  font-family: "Roboto", 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+header {
+    background-color: rgb(255, 255, 255);
+}
+
+.box {
+    width: 100%;
+    position: relative;
+    margin: 0 auto;
+}
+
+nav {
+    position: absolute;
+    top: 38px;
+    right: 20px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 0 0 25px;
+    font-size: 20px;
+}
+
+nav a {
+    color: rgb(0, 0, 99);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: brown;
+    text-decoration: underline;
+}
+
+.imagem1 {
+    width: 100%;
+}
+
+.main-index {
+    background-color: rgb(255, 255, 255);
+    padding: 60px;
+}
+
+.titulo-centralizado {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.principal p {
+    margin-bottom: 15px;
+}
+
+.principal strong {
+    font-weight: bold;
+}
+
+.principal em {
+    font-style: italic;
+}
+
+.conteudo-diferencial {
+    width: 640px;
+    margin: 0 auto;
+}
+
+.lista-diferencial {
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.itens {
+    line-height: 1.5;
+}
+
+.itens:first-child {
+    font-weight: bold;
+}
+
+.itens::before {
+    content: "\27a4"" ";
+}
+
+.imagem2 {
+    width: 60%;
+    box-shadow: 10px 10px 10px 0 #000000;
+    margin-bottom: 30px;
+    transition: 400ms;
+}
+
+.imagem2:hover {
+    opacity: 0.7;
+}
+
+.video {
+    width: 560px;
+    margin: 15px auto;
+}
+
+.mapa {
+    padding: 30px 0;
+}
+
+.mapa p {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.main-servicos {
+    background-color: brown;
+    padding: 60px;
+}
+
+.servicos {
+    width: 940px;
+    margin: 0 auto;
+}
+
+.servicos li {
+    background-color: white;
+    display: inline-block;
+    text-align: center;
+    padding: 6px;
+    margin: 1%;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 30px;
+   
+}
+
+.servicos li:hover {
+    border: 2px solid darkblue;
+}
+
+.servicos h2 {
+    color: darkblue;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.servicos .descricao {
+    font-size: 18px;
+    width: 275px;    
+}
+
+.main-fale{
+    background-color: bisque;
+    padding-bottom: 20px;
+}
+
+form {
+    font-size: 16px;
+    width: 940px;
+    padding: 40px;
+    padding-left: 250px;
+}
+
+form label, form legend{
+    display: block;
+    margin: 0 0 10px;
+}
+
+.input-text {
+    display: block;
+    margin: 0 0 10px;
+    padding: 6px 15px;
+    width: 50%;
+}
+
+.checkbox{
+    margin: 20px 0;
+    color: darkblue;
+}
+
+.enviar{
+    width: 30%;
+    padding: 10px 0;
+    background-color: rgb(47, 212, 47);
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.enviar:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(47, 212, 47);
+}
+
+form table {
+    margin-top: 50px;
+    padding-left: 250px;
+    
+    }
+
+th {
+    background-color: brown;
+    color: aliceblue;
+    font-weight: bold;
+}
+
+th, td {
+    
+    border: 1px solid brown;
+    padding: 8px 15px;
+}
+
+footer{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 50px;
+}
+
+@media screen and (max-width: 480px) {
+
+    .box, .principal, .conteudo-diferencial, .mapa, .video {
+        width: auto;
+    }
+
+     
+    h1 {
+        text-align: center;    
+    }
+
+    nav {
+        text-align: center;
+        position: static;
+    }
+
+    nav a {
+        font-size: 18px;
+    }    
+
+    .lista-diferencial, .imagem2, main, .servicos {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .main-index, .main-servicos, .main-fale {
+        padding: 0;
+    }
+
+    
+
+}
